@@ -1,6 +1,6 @@
 ### Hey, I'm Fred
 Just a regular dude who likes building websites, and racking up unfinished side projects (lol).
-Self taught dev in Dublin using React and WordPress. Actively hunting for a web dev role.
+Self taught dev in Dublin using React and WordPress. Actively hunting for a web dev role or anything related.
 
 - 🔭 Building w/ **React, Tailwind CSS, and WordPress/PHP**, throwing in Next.js and Framer Motion when things need extra flair
 - 🌱 Leveling up my JS/React fundamentals and going deep on headless WordPress

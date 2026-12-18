@@ -1,4 +1,4 @@
-### Hey, I'm Fred
+### Hey, I'm Fred (short for Frederico) my mates call me Erick though
 Just a regular dude who likes building websites, and racking up unfinished side projects (lol).
 Self taught dev in Dublin using React and WordPress. Actively hunting for a web dev role or anything related.
 
